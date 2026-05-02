@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultation Tarot Privée</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 50px;
+      background: linear-gradient(45deg, #1a1a1a, #330033);
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .btn {
+      display: inline-block;
+      padding: 15px 25px;
+      margin-top: 20px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .services, .testimonials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>🔮 Consultation Tarot Privée</h1>
+  <p>Réponses claires sur amour, argent et avenir</p>
+  <a class="btn" href="https://wa.me/22900000000">📲 Consulter sur WhatsApp</a>
+</header><section>
+  <h2>Mes Services</h2>
+  <div class="services">
+    <div class="card">💖 Amour & Relations</div>
+    <div class="card">💰 Finances & Travail</div>
+    <div class="card">🔮 Avenir & Destin</div>
+  </div>
+</section><section>
+  <h2>Témoignages</h2>
+  <div class="testimonials">
+    <div class="card">"Incroyable précision !" ⭐⭐⭐⭐⭐</div>
+    <div class="card">"Réponses rapides et vraies" ⭐⭐⭐⭐⭐</div>
+    <div class="card">"Je recommande à 100%" ⭐⭐⭐⭐⭐</div>
+  </div>
+</section><section>
+  <h2>Contact</h2>
+  <p>Clique ci-dessous pour une consultation immédiate</p>
+  <a class="btn" href="https://wa.me/22955573234">📲 WhatsApp</a>
+</section><footer>
+  <p>© 2026 Consultation Tarot - Tous droits réservés</p>
+</footer></body>
+</html>
