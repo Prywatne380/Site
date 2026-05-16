@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Programme Promotionnel</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#0b1020;
+      color:white;
+    }
+
+    header{
+      padding:60px 20px;
+      text-align:center;
+      background:linear-gradient(135deg,#1a237e,#512da8);
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:18px;
+      opacity:0.9;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .form-box{
+      background:#151c35;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .form-box h2{
+      margin-bottom:20px;
+      text-align:center;
+    }
+
+    .input-group{
+      margin-bottom:15px;
+    }
+
+    .input-group input{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      outline:none;
+      background:#202944;
+      color:white;
+      font-size:16px;
+    }
+
+    .btn{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:#ff9800;
+      color:white;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ffb74d;
+    }
+
+    .testimonials{
+      margin-top:60px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .testimonials h2{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .slider{
+      display:flex;
+      gap:20px;
+      animation:scroll 20s linear infinite;
+      width:max-content;
+    }
+
+    .card{
+      background:#151c35;
+      padding:20px;
+      border-radius:15px;
+      min-width:220px;
+      text-align:center;
+    }
+
+    .card img{
+      width:80px;
+      height:80px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-bottom:10px;
+    }
+
+    .card h3{
+      margin-bottom:5px;
+    }
+
+    .card p{
+      font-size:14px;
+      opacity:0.8;
+    }
+
+    @keyframes scroll{
+      from{
+        transform:translateX(0);
+      }
+      to{
+        transform:translateX(-50%);
+      }
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+      background:#111827;
+      font-size:14px;
+      opacity:0.7;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎉 Programme Promotionnel International</h1>
+    <p>Remplissez vos informations pour participer à notre campagne promotionnelle.</p>
+  </header>
+
+  <div class="container">
+
+    <div class="form-box">
+      <h2>Formulaire de Participation</h2>
+
+      <form id="promoForm">
+
+        <div class="input-group">
+          <input type="text" id="nom" placeholder="Nom" required>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="prenom" placeholder="Prénom" required>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="pays" placeholder="Pays" required>
+        </div>
+
+        <div class="input-group">
+          <input type="tel" id="telephone" placeholder="Numéro de téléphone" required>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="adresse" placeholder="Adresse" required>
+        </div>
+
+        <button type="submit" class="btn">
+          Envoyer ma participation
+        </button>
+
+      </form>
+    </div>
+
+    <div class="testimonials">
+      <h2>Participants satisfaits</h2>
+
+      <div class="slider">
+
+        <div class="card">
+          <img src="https://i.pravatar.cc/150?img=1">
+          <h3>Daniel</h3>
+          <p>Canada</p>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pravatar.cc/150?img=2">
+          <h3>Sarah</h3>
+          <p>France</p>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pravatar.cc/150?img=3">
+          <h3>Michael</h3>
+          <p>USA</p>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pravatar.cc/150?img=4">
+          <h3>Amina</h3>
+          <p>Maroc</p>
+        </div>
+
+        <div class="card">
+          <img src="https://i.pravatar.cc/150?img=5">
+          <h3>Kevin</h3>
+          <p>UK</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 Programme Promotionnel - Tous droits réservés
+  </footer>
+
+  <script>
+
+    document.getElementById("promoForm")
+    .addEventListener("submit", function(e){
+
+      e.preventDefault();
+
+      let nom = document.getElementById("nom").value;
+      let prenom = document.getElementById("prenom").value;
+      let pays = document.getElementById("pays").value;
+      let telephone = document.getElementById("telephone").value;
+      let adresse = document.getElementById("adresse").value;
+
+      let message =
+`Bonjour, nouvelle participation :
+
+Nom : ${nom}
+Prénom : ${prenom}
+Pays : ${pays}
+Téléphone : ${telephone}
+Adresse : ${adresse}`;
+
+      let whatsappURL =
+"https://wa.me/22955573234?text=" + encodeURIComponent(message);
+
+      window.open(whatsappURL, "_blank");
+
+    });
+
+  </script>
+
+</body>
+</html>
